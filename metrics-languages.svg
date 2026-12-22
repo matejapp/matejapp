@@ -21,24 +21,24 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="155.66981142858876" height="8" fill="#22c55e"/>
-                    <rect mask="url(#languages-bar)" x="155.66981142858876" y="0" width="152.11111943120423" height="8" fill="#a855f7"/>
-                    <rect mask="url(#languages-bar)" x="307.780930859793" y="0" width="67.29451799951059" height="8" fill="#8b5cf6"/>
-                    <rect mask="url(#languages-bar)" x="375.07544885930355" y="0" width="39.24701602193332" height="8" fill="#84cc16"/>
-                    <rect mask="url(#languages-bar)" x="414.3224648812369" y="0" width="25.965124191386092" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="440.287589072623" y="0" width="19.712410927377018" height="8" fill="#7c3aed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="157.05665612297852" height="8" fill="#a855f7"/>
+                    <rect mask="url(#languages-bar)" x="157.05665612297852" y="0" width="153.16932890775394" height="8" fill="#22c55e"/>
+                    <rect mask="url(#languages-bar)" x="310.22598503073243" y="0" width="66.21358416615156" height="8" fill="#8b5cf6"/>
+                    <rect mask="url(#languages-bar)" x="376.439569196884" y="0" width="38.6166017068059" height="8" fill="#84cc16"/>
+                    <rect mask="url(#languages-bar)" x="415.0561709036899" y="0" width="25.548053350250978" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="440.60422425394086" y="0" width="19.395775746059083" height="8" fill="#7c3aed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#22c55e" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#a855f7" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TypeScript
+                                Python
                             </div>
                             <small>
-                                <div>33.84%</div>
+                                <div>34.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,7 +49,7 @@
                                 C#
                             </div>
                             <small>
-                                <div>14.63%</div>
+                                <div>14.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -60,7 +60,7 @@
                                 PLpgSQL
                             </div>
                             <small>
-                                <div>5.64%</div>
+                                <div>5.55%</div>
                             </small>
                         </div>
                     </section>
@@ -68,12 +68,12 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#a855f7" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#22c55e" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                TypeScript
                             </div>
                             <small>
-                                <div>33.07%</div>
+                                <div>33.3%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -84,7 +84,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>8.53%</div>
+                                <div>8.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -95,7 +95,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>4.29%</div>
+                                <div>4.22%</div>
                             </small>
                         </div>
                     </section>
